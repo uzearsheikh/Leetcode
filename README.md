@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0701-insert-into-a-binary-search-tree](https://github.com/uzearsheikh/Leetcode/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0704-binary-search](https://github.com/uzearsheikh/Leetcode/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/uzearsheikh/Leetcode/tree/master/0875-koko-eating-bananas) |
+| [2179-count-good-triplets-in-an-array](https://github.com/uzearsheikh/Leetcode/tree/master/2179-count-good-triplets-in-an-array) |
 ## Binary Tree
 |  |
 | ------- |
@@ -225,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/uzearsheikh/Leetcode/tree/master/1578-minimum-time-to-make-rope-colorful) |
 | [1710-maximum-units-on-a-truck](https://github.com/uzearsheikh/Leetcode/tree/master/1710-maximum-units-on-a-truck) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/uzearsheikh/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2179-count-good-triplets-in-an-array](https://github.com/uzearsheikh/Leetcode/tree/master/2179-count-good-triplets-in-an-array) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/uzearsheikh/Leetcode/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/uzearsheikh/Leetcode/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Dynamic Programming
@@ -522,6 +524,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/uzearsheikh/Leetcode/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/uzearsheikh/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/uzearsheikh/Leetcode/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
+| [2179-count-good-triplets-in-an-array](https://github.com/uzearsheikh/Leetcode/tree/master/2179-count-good-triplets-in-an-array) |
 ## Quickselect
 |  |
 | ------- |
@@ -622,4 +625,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/uzearsheikh/Leetcode/tree/master/0287-find-the-duplicate-number) |
+## Binary Indexed Tree
+|  |
+| ------- |
+| [2179-count-good-triplets-in-an-array](https://github.com/uzearsheikh/Leetcode/tree/master/2179-count-good-triplets-in-an-array) |
+## Segment Tree
+|  |
+| ------- |
+| [2179-count-good-triplets-in-an-array](https://github.com/uzearsheikh/Leetcode/tree/master/2179-count-good-triplets-in-an-array) |
+## Merge Sort
+|  |
+| ------- |
+| [2179-count-good-triplets-in-an-array](https://github.com/uzearsheikh/Leetcode/tree/master/2179-count-good-triplets-in-an-array) |
+## Ordered Set
+|  |
+| ------- |
+| [2179-count-good-triplets-in-an-array](https://github.com/uzearsheikh/Leetcode/tree/master/2179-count-good-triplets-in-an-array) |
 <!---LeetCode Topics End-->
