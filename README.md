@@ -575,6 +575,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0176-second-highest-salary](https://github.com/uzearsheikh/Leetcode/tree/master/0176-second-highest-salary) |
+| [0178-rank-scores](https://github.com/uzearsheikh/Leetcode/tree/master/0178-rank-scores) |
 | [0182-duplicate-emails](https://github.com/uzearsheikh/Leetcode/tree/master/0182-duplicate-emails) |
 | [1757-recyclable-and-low-fat-products](https://github.com/uzearsheikh/Leetcode/tree/master/1757-recyclable-and-low-fat-products) |
 ## Complete Knapsack
